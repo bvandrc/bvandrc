@@ -3,7 +3,7 @@
 <div align="center">
 
 <p>
-  SDET, React developer, type-safety stickler.
+  SDET, React developer, type-safety maximalist.
   <br />
   9 years writing code and tests, from hardware to web apps.
   <br />
