@@ -115,6 +115,16 @@ export const PROJECTS: ProjectSection[] = [
         embed: { scale: 0.75 },
       },
       {
+        name: 'Bike Ride Tracker',
+        href: 'https://bvandrc.github.io/bike-ride-mapper/',
+        type: 'react',
+        repo: 'bike-ride-mapper',
+        blurb: 'Interactive map of years of my GPS bike ride data.',
+        screenshot:
+          './project-screenshots/resized/screenshot-bike-ride-mapper.png',
+        embed: { scale: 0.9 },
+      },
+      {
         name: 'Portfolio Website',
         href: 'https://bvandercar.dev/',
         type: 'react',
@@ -124,16 +134,6 @@ export const PROJECTS: ProjectSection[] = [
         screenshot:
           './project-screenshots/resized/screenshot-bvandercar-dev.png',
         shownOnSite: false,
-      },
-      {
-        name: 'Bike Ride Tracker',
-        href: 'https://bvandrc.github.io/bike-ride-mapper/',
-        type: 'react',
-        repo: 'bike-ride-mapper',
-        blurb: 'Interactive map of years of my GPS bike ride data.',
-        screenshot:
-          './project-screenshots/resized/screenshot-bike-ride-mapper.png',
-        embed: { scale: 0.9 },
       },
       {
         name: 'DJ Website',
