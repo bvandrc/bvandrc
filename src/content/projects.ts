@@ -121,6 +121,8 @@ export const PROJECTS: ProjectSection[] = [
         repo: 'bvandercar.dev',
         blurb:
           "My portfolio: this page's projects with live previews, and charts of each one's commits, PRs, and downloads over time.",
+        screenshot:
+          './project-screenshots/resized/screenshot-bvandercar-dev.png',
         shownOnSite: false,
       },
       {
