@@ -17,11 +17,10 @@
 ## 🌟&nbsp; Projects &nbsp;🌟
 
 <p>
-  <a href="#react-websites"><img src="https://badgesmith.bvandrc.workers.dev/?items=react:&amp;color=none&amp;iconColor=61DAFB&amp;textColor=61DAFB&amp;height=15&amp;padY=0" height="15" alt /></a><a href="#react-websites"><strong>React Websites</strong></a>
-   · 
-  🧪&nbsp;<a href="#testing-ci-tooling"><strong>Testing &amp; CI Tooling</strong></a> · 
-  🛠️&nbsp;<a href="#other-tools"><strong>Other Tools</strong></a> · 
-  🎧&nbsp;<a href="#dj-music"><strong>DJ / Music</strong></a> · 
+  <a href="#react-websites"><img src="https://badgesmith.bvandrc.workers.dev/?items=react:&amp;color=none&amp;iconColor=61DAFB&amp;textColor=61DAFB&amp;height=15&amp;padY=0" height="15" alt /></a><a href="#react-websites"><strong>React Websites</strong></a>&nbsp;&nbsp; 
+  🧪&nbsp;<a href="#testing-ci-tooling"><strong>Testing &amp; CI Tooling</strong></a>&nbsp;&nbsp; 
+  🛠️&nbsp;<a href="#other-tools"><strong>Other Tools</strong></a>&nbsp;&nbsp; 
+  🎧&nbsp;<a href="#dj-music"><strong>DJ / Music</strong></a>&nbsp;&nbsp; 
   🔌&nbsp;<a href="#hardware"><strong>Hardware</strong></a>
 </p>
 <h3 id="react-websites">

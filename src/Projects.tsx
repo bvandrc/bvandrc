@@ -63,6 +63,12 @@ const BADGE_GAP = 1
 /** A screenshot's width, unless its project sets `screenshotWidth`. */
 const SCREENSHOT_WIDTH = 380
 
+/**
+ * `&nbsp;` between the contents line's entries, before the plain space that
+ * ends the gap. No `·` between them: each entry's icon already marks its start.
+ */
+const CONTENTS_GAP = 2
+
 /** A run of `&nbsp;`; `build.ts` writes the entity back out. */
 const Gap = ({ n }: { n: number }) => <>{'\u00a0'.repeat(n)}</>
 
@@ -205,7 +211,10 @@ export const Projects = () => (
         // covers the section's name and nothing else
         return (
           <>
-            {i > 0 && ' · '}
+            {/* ends in a plain space, so the row can wrap between entries,
+                and any line break the printer adds collapses into it; one text
+                node with the &nbsp;s, since a lone space is dropped */}
+            {i > 0 && `${'\u00a0'.repeat(CONTENTS_GAP)} `}
             <SectionIconLink icon={s.icon} href={href} />
             {sectionIconGap(s.icon)}
             <a href={href}>
