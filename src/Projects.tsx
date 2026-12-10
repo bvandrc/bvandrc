@@ -137,9 +137,8 @@ const ProjectEntry = ({ p }: { p: Project }) => {
           so the title centers on its own text, and a second one is the gap
           after it. The title is a badge rather than bold text: README body
           text is 16px and nothing in the markup can change that, while a badge
-          is drawn at whatever size we ask for. Bold and underlined is what
-          GitHub makes of a link in bold body text, so it reads as the link it
-          is wrapped in.
+          is drawn at whatever size we ask for. Semibold and underlined, so it
+          reads as the link it is wrapped in.
 
           On a narrow viewport the title fills the line and the spacers close,
           so it sits alone with the rest of its line wrapped beneath it. That
