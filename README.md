@@ -14,6 +14,12 @@
   Most of what's here started as something I needed and couldn't find.
 </p>
 
+<p>
+  🌐 
+  <a href="https://bvandercar.dev/" target="_blank" rel="noopener">bvandercar.dev</a>
+   🌐
+</p>
+
 ## 🌟&nbsp; Projects &nbsp;🌟
 
 <p>
@@ -39,6 +45,15 @@
   <br />
   <a href="https://taskrankr.com/guest" target="_blank" rel="noopener">
     <img src="./project-screenshots/resized/screenshot-taskrankr.png" width="385" alt="TaskRankr — screenshot preview" />
+  </a>
+</p>
+<p>
+  <a href="https://bvandercar.dev/" target="_blank" rel="noopener"><picture><source media="(max-width: 1199px)" srcset="./assets/spacer.png" width="0" height="14" /><img src="./assets/spacer.png" width="92" height="14" alt /></picture><picture><source media="(max-width: 1199px)" srcset="https://badgesmith.bvandrc.workers.dev/?items=Portfolio%20Website&amp;color=none&amp;iconColor=2f81f7&amp;textColor=2f81f7&amp;height=22&amp;padY=0&amp;bold=true&amp;underline=true&amp;font=arial&amp;fontSize=18" width="2000" height="22" /><source media="(prefers-color-scheme: light)" srcset="https://badgesmith.bvandrc.workers.dev/?items=Portfolio%20Website&amp;color=none&amp;iconColor=0969da&amp;textColor=0969da&amp;height=22&amp;padY=0&amp;bold=true&amp;underline=true&amp;font=arial&amp;fontSize=18" /><img src="https://badgesmith.bvandrc.workers.dev/?items=Portfolio%20Website&amp;color=none&amp;iconColor=2f81f7&amp;textColor=2f81f7&amp;height=22&amp;padY=0&amp;bold=true&amp;underline=true&amp;font=arial&amp;fontSize=18" height="22" title="https://bvandercar.dev/" alt="Portfolio Website" /></picture><picture><source media="(max-width: 1199px)" srcset="./assets/spacer.png" width="0" height="14" /><img src="./assets/spacer.png" width="9" height="14" alt /></picture></a><a href="https://github.com/bvandrc/bvandercar.dev" target="_blank" rel="noopener"><img src="https://badgesmith.bvandrc.workers.dev/?items=react:&amp;color=none&amp;iconColor=8B949E&amp;textColor=8B949E&amp;height=22&amp;padY=4" height="22" alt="React" title="React" /></a>&nbsp;&nbsp;<a href="https://github.com/bvandrc/bvandercar.dev" target="_blank" rel="noopener"><picture><source media="(prefers-color-scheme: light)" srcset="https://badgesmith.bvandrc.workers.dev/?items=file-directory:repo&amp;color=none&amp;iconColor=0969da&amp;textColor=0969da&amp;height=22&amp;padY=4.5&amp;iconScale=0.8" /><img src="https://badgesmith.bvandrc.workers.dev/?items=file-directory:repo&amp;color=none&amp;iconColor=2f81f7&amp;textColor=2f81f7&amp;height=22&amp;padY=4.5&amp;iconScale=0.8" height="22" title="GitHub Repository" alt="GitHub Repository" /></picture></a>
+  <br />
+  My portfolio: this page's projects with live previews, and charts of each one's commits, PRs, and downloads over time.
+  <br />
+  <a href="https://bvandercar.dev/" target="_blank" rel="noopener">
+    <img src="./project-screenshots/resized/screenshot-bvandercar-dev.png" width="385" alt="Portfolio Website — screenshot preview" />
   </a>
 </p>
 <p>

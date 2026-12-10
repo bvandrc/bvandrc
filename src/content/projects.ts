@@ -26,6 +26,13 @@ export type Project = {
    * screenshot; the README ignores it. Leave it off a site that refuses framing.
    */
   embed?: ProjectEmbed
+  /**
+   * Whether bvandercar.dev shows this project's card. Defaults to true.
+   *
+   * Off for the site itself, whose readers are already on it. The README
+   * shows every project either way.
+   */
+  shownOnSite?: boolean
 }
 
 export type ProjectEmbed = {
@@ -106,6 +113,17 @@ export const PROJECTS: ProjectSection[] = [
           'My flagship project: after trying 30+ to-do apps, I built my own. An offline-first, cross-device-synced task manager with advanced ranking, nesting, dependencies, customization, and rules. {prs}+ PRs, each reviewed and refined.',
         screenshot: './project-screenshots/resized/screenshot-taskrankr.png',
         embed: { scale: 0.75 },
+      },
+      {
+        name: 'Portfolio Website',
+        href: 'https://bvandercar.dev/',
+        type: 'react',
+        repo: 'bvandercar.dev',
+        blurb:
+          "My portfolio: this page's projects with live previews, and charts of each one's commits, PRs, and downloads over time.",
+        screenshot:
+          './project-screenshots/resized/screenshot-bvandercar-dev.png',
+        shownOnSite: false,
       },
       {
         name: 'Bike Ride Tracker',
