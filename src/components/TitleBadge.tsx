@@ -23,8 +23,10 @@ const TITLE_FONT = 'arial'
  * text to it would mean a larger title could only come from a larger box.
  *
  * Under the 20 a section heading uses, so the two still read as a hierarchy.
+ * Just under 18 rather than 18 itself: the semibold outline reaches past the
+ * glyphs, and 17.96 is the most the renderer fits in `BADGE_HEIGHT` with it.
  */
-const TITLE_FONT_SIZE = 18
+const TITLE_FONT_SIZE = 17.9
 
 /**
  * Width a title asks for on a narrow viewport, to fill exactly one line, in px.
