@@ -61,7 +61,7 @@ const ICON_GAP = badgeGap(TEXT_ICON_GAP, TYPE_ICON_PAD)
 const BADGE_GAP = 1
 
 /** A screenshot's width, unless its project sets `screenshotWidth`. */
-const SCREENSHOT_WIDTH = 380
+const DEFAULT_SCREENSHOT_WIDTH = 380
 
 /**
  * `&nbsp;` between the contents line's entries, before the plain space that
@@ -190,7 +190,7 @@ const ProjectEntry = ({ p }: { p: Project }) => {
           <a href={href} target="_blank" rel="noopener">
             <img
               src={p.screenshot}
-              width={p.screenshotWidth ?? SCREENSHOT_WIDTH}
+              width={p.screenshotWidth ?? DEFAULT_SCREENSHOT_WIDTH}
               alt={`${p.name} — screenshot preview`}
             />
           </a>
