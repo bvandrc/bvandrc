@@ -15,6 +15,7 @@ import type { Project } from './content/projects'
 import { fillBlurb, PROJECTS } from './content/projects'
 import { REPO_COUNTS } from './generated/repo-counts'
 import { badgeGap, NBSP_WIDTH } from './lib/badge'
+import { nbsp } from './lib/nbsp'
 
 /** `&nbsp;` after the title back when it was text. */
 const TEXT_TITLE_GAP = 4
@@ -60,8 +61,17 @@ const ICON_GAP = badgeGap(TEXT_ICON_GAP, TYPE_ICON_PAD)
  */
 const BADGE_GAP = 1
 
-/** A run of `&nbsp;`; `build.ts` writes the entity back out. */
-const Gap = ({ n }: { n: number }) => <>{'\u00a0'.repeat(n)}</>
+/** A screenshot's width, unless its project sets `screenshotWidth`. */
+const DEFAULT_SCREENSHOT_WIDTH = 380
+
+/**
+ * `&nbsp;` between the contents line's entries, before the plain space that
+ * ends the gap. No `·` between them: each entry's icon already marks its start.
+ */
+const CONTENTS_GAP = 2
+
+/** A run of `&nbsp;`, as JSX. */
+const Gap = ({ n }: { n: number }) => <>{nbsp(n)}</>
 
 /**
  * A blank image `width` wide, which a narrow viewport shrinks to nothing.
@@ -181,7 +191,7 @@ const ProjectEntry = ({ p }: { p: Project }) => {
           <a href={href} target="_blank" rel="noopener">
             <img
               src={p.screenshot}
-              width="385"
+              width={p.screenshotWidth ?? DEFAULT_SCREENSHOT_WIDTH}
               alt={`${p.name} — screenshot preview`}
             />
           </a>
@@ -202,10 +212,15 @@ export const Projects = () => (
         // covers the section's name and nothing else
         return (
           <>
-            {i > 0 && ' · '}
+            {/* ends in a plain space, so the row can wrap between entries,
+                and any line break the printer adds collapses into it; one text
+                node with the &nbsp;s, since a lone space is dropped */}
+            {i > 0 && `${nbsp(CONTENTS_GAP)} `}
             <SectionIconLink icon={s.icon} href={href} />
             {sectionIconGap(s.icon)}
-            <a href={href}>{s.title}</a>
+            <a href={href}>
+              <strong>{s.title}</strong>
+            </a>
           </>
         )
       })}
