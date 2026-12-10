@@ -1,4 +1,9 @@
-import { type BadgeItem, type BadgeOptions, renderBadge } from 'badgesmith'
+import {
+  type BadgeItem,
+  type BadgeOptions,
+  type BadgeStyle,
+  renderBadge,
+} from 'badgesmith'
 
 /** The deployed worker that renders every badge on a project's title line. */
 const WORKER_ORIGIN = 'https://badgesmith.bvandrc.workers.dev'
@@ -45,6 +50,20 @@ export const badgePad = (contentHeight: number) => (6 * contentHeight) / 14
 export const badgeGap = (count: number, pad: number) =>
   Math.max(0, Math.round((count * NBSP_WIDTH - pad) / NBSP_WIDTH))
 
+/** The weights a badge's values can be drawn in, beyond the regular one. */
+type BadgeWeight = 'bold' | 'semibold'
+
+/**
+ * The renderer's flag for each weight.
+ *
+ * It takes each as a flag of its own and refuses both at once, so one name
+ * picks the one flag rather than a caller setting two that could disagree.
+ */
+const WEIGHT_FLAGS = {
+  bold: { bold: true },
+  semibold: { semibold: true },
+} as const satisfies Record<BadgeWeight, BadgeStyle>
+
 export type BadgeParams = {
   items: BadgeItem[]
   /** icon and text fill, hex without the leading '#' */
@@ -65,7 +84,8 @@ export type BadgeParams = {
   height?: number
   /** draws the icons smaller against their values; 1 fills the height */
   iconScale?: number
-  bold?: boolean
+  /** draws the values heavier than regular; left off, they are regular */
+  weight?: BadgeWeight
   underline?: boolean
   /**
    * Face the values are drawn in.
@@ -101,7 +121,7 @@ const badgeOptions = ({
   height = BADGE_HEIGHT,
   contentHeight = height,
   iconScale,
-  bold,
+  weight,
   underline,
   font,
   fontSize,
@@ -115,7 +135,8 @@ const badgeOptions = ({
     padY: (height - contentHeight) / 2,
     iconSide: iconRight ? 'right' : undefined,
     iconScale,
-    bold,
+    // spread where `bold` always sat, so a URL's params keep their order
+    ...(weight === undefined ? {} : WEIGHT_FLAGS[weight]),
     underline,
     font,
     fontSize,
