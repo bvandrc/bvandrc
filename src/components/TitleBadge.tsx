@@ -32,7 +32,7 @@ const TITLE_FONT_SIZE = 18
  * Opens up semibold Arial, whose letters sit close at this size, so a title
  * reads as a heading rather than as body text set large.
  */
-const TITLE_LETTER_SPACING = 1
+const TITLE_LETTER_SPACING = 0.7
 
 /**
  * Width a title asks for on a narrow viewport, to fill exactly one line, in px.
