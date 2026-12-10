@@ -102,6 +102,8 @@ export type BadgeParams = {
    * to how tall the badge is — and the height is what badges align by.
    */
   fontSize?: number
+  /** extra space between the letters of each value, in px */
+  letterSpacing?: number
 }
 
 /**
@@ -125,6 +127,7 @@ const badgeOptions = ({
   underline,
   font,
   fontSize,
+  letterSpacing,
 }: BadgeParams) =>
   ({
     items,
@@ -140,6 +143,7 @@ const badgeOptions = ({
     underline,
     font,
     fontSize,
+    letterSpacing,
   }) satisfies BadgeOptions
 
 /**

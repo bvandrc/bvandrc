@@ -27,6 +27,14 @@ const TITLE_FONT = 'arial'
 const TITLE_FONT_SIZE = 18
 
 /**
+ * Extra space between a title's letters, in px.
+ *
+ * Opens up semibold Arial, whose letters sit close at this size, so a title
+ * reads as a heading rather than as body text set large.
+ */
+const TITLE_LETTER_SPACING = 1
+
+/**
  * Width a title asks for on a narrow viewport, to fill exactly one line, in px.
  *
  * Wider than any README column, so GitHub's `max-width: 100%` on images
@@ -60,6 +68,7 @@ export const TitleBadge = ({ name, href }: { name: string; href: string }) => {
       underline: true,
       font: TITLE_FONT,
       fontSize: TITLE_FONT_SIZE,
+      letterSpacing: TITLE_LETTER_SPACING,
     })
   return (
     <ThemedBadge
