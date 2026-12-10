@@ -121,9 +121,18 @@ const badgeOptions = ({
     fontSize,
   }) satisfies BadgeOptions
 
-/** The URL of a badge, sized and styled like every other on the title line. */
+/**
+ * The URL of a badge, sized and styled like every other on the title line.
+ *
+ * Throws badgesmith's `InvalidBadgeError` for a badge the worker would answer
+ * with a 400, so a URL that would draw a broken image fails the build instead.
+ */
 export const badgeSrc = (params: BadgeParams) => {
-  const { items, ...style } = badgeOptions(params)
+  const options = badgeOptions(params)
+  // the package holds a badge to the worker's own limits, so drawing it here
+  // checks the URL against them; what it draws is thrown away
+  renderBadge(options)
+  const { items, ...style } = options
   // the separators are the syntax, so only the values are escaped — a project
   // name carries spaces where a count or a slug never does. An icon with no
   // value keeps its colon, which is how the worker reads that form back
