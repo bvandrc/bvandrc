@@ -16,7 +16,7 @@ type RepoCounts = {
  */
 export const REPO_COUNTS: Record<string, RepoCounts | undefined> = {
   'SD': { commits: 823, prs: 264 },
-  'TaskRankr': { commits: 736, prs: 668 },
+  'TaskRankr': { commits: 739, prs: 672 },
   'arduino-totem': { commits: 36, prs: 7 },
   'badgesmith': { commits: 30, prs: 30 },
   'bike-ride-mapper': { commits: 94, prs: 45 },
@@ -27,6 +27,7 @@ export const REPO_COUNTS: Record<string, RepoCounts | undefined> = {
   'mik-automator': { commits: 23, prs: 22, downloads: 1424 },
   'persistent-logger': { commits: 20, prs: 19, downloads: 911 },
   'pr-diff-line-count': { commits: 31, prs: 35 },
+  'radix-rte': { commits: 15, prs: 14, downloads: 598 },
   'react-component-test-suite': { commits: 23, prs: 23, downloads: 858 },
   'react-toolkit': { commits: 47, prs: 45, downloads: 4067 },
   'serato-tools': { commits: 570, prs: 317, downloads: 83443 },
