@@ -230,6 +230,15 @@ export const PROJECTS: ProjectSection[] = [
         blurb: 'Generic React hooks and helpers for browser UI behavior.',
       },
       {
+        name: 'radix-rich-text-editor',
+        href: 'https://www.npmjs.com/package/@bvandrc/radix-rich-text-editor',
+        type: 'npm',
+        repo: 'radix-rte',
+        npmPackage: '@bvandrc/radix-rich-text-editor',
+        blurb:
+          'Tiptap rich text editor for React with a formatting toolbar, checklists, tables, and full screen, drawn with your own Radix components and themed through your colors.',
+      },
+      {
         name: 'badgesmith',
         href: 'https://badgesmith.bvandrc.workers.dev/',
         type: 'worker',
