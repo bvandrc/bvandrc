@@ -71,7 +71,7 @@
   My side hobby. All custom React components, using the SoundCloud API.
   <br />
   <a href="https://specialingredientbass.com/" target="_blank" rel="noopener">
-    <img src="./project-screenshots/resized/screenshot-specialingredientbass.png" width="385" alt="DJ Website — screenshot preview" />
+    <img src="./project-screenshots/resized/screenshot-specialingredientbass.png" width="225" alt="DJ Website — screenshot preview" />
   </a>
 </p>
 <p>
@@ -80,7 +80,7 @@
   CMS-driven storefront with custom React components, built for a friend.
   <br />
   <a href="https://womanhoodofwubz.pages.dev/" target="_blank" rel="noopener">
-    <img src="./project-screenshots/resized/screenshot-womanhoodofwubz.png" width="385" alt="Retail Website — screenshot preview" />
+    <img src="./project-screenshots/resized/screenshot-womanhoodofwubz.png" width="225" alt="Retail Website — screenshot preview" />
   </a>
 </p>
 <h3 id="testing-ci-tooling">🧪&nbsp;&nbsp;&nbsp;&nbsp;Testing &amp; CI Tooling&nbsp;&nbsp;&nbsp;&nbsp;🧪</h3>

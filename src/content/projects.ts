@@ -22,6 +22,13 @@ export type Project = {
   /** screenshot path; its alt text is derived from the project name */
   screenshot?: string
   /**
+   * The README's width for the screenshot, in px. Defaults to 385.
+   *
+   * Narrower for a side project, so it stays in line with the others while
+   * taking less of the page. bvandercar.dev ignores it.
+   */
+  screenshotWidth?: number
+  /**
    * bvandercar.dev shows the live site at `href` in an iframe, in place of the
    * screenshot; the README ignores it. Leave it off a site that refuses framing.
    */
@@ -144,6 +151,7 @@ export const PROJECTS: ProjectSection[] = [
           'My side hobby. All custom React components, using the SoundCloud API.',
         screenshot:
           './project-screenshots/resized/screenshot-specialingredientbass.png',
+        screenshotWidth: 225,
         embed: { scale: 0.5, posterHeight: 48 },
       },
       {
@@ -155,6 +163,7 @@ export const PROJECTS: ProjectSection[] = [
           'CMS-driven storefront with custom React components, built for a friend.',
         screenshot:
           './project-screenshots/resized/screenshot-womanhoodofwubz.png',
+        screenshotWidth: 225,
         embed: { scale: 0.6, posterHeight: 48 },
       },
     ],

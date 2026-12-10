@@ -60,6 +60,9 @@ const ICON_GAP = badgeGap(TEXT_ICON_GAP, TYPE_ICON_PAD)
  */
 const BADGE_GAP = 1
 
+/** A screenshot's width, unless its project sets `screenshotWidth`. */
+const SCREENSHOT_WIDTH = 385
+
 /** A run of `&nbsp;`; `build.ts` writes the entity back out. */
 const Gap = ({ n }: { n: number }) => <>{'\u00a0'.repeat(n)}</>
 
@@ -181,7 +184,7 @@ const ProjectEntry = ({ p }: { p: Project }) => {
           <a href={href} target="_blank" rel="noopener">
             <img
               src={p.screenshot}
-              width="385"
+              width={p.screenshotWidth ?? SCREENSHOT_WIDTH}
               alt={`${p.name} — screenshot preview`}
             />
           </a>
