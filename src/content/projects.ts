@@ -236,7 +236,7 @@ export const PROJECTS: ProjectSection[] = [
         repo: 'radix-rte',
         npmPackage: '@bvandrc/radix-rich-text-editor',
         blurb:
-          'Tiptap rich text editor for React with a formatting toolbar, checklists, tables, and full screen, drawn with your own Radix components and themed through your colors.',
+          'Tiptap rich text editor for React, with checklists and tables, built from your own Radix components.',
       },
       {
         name: 'badgesmith',
