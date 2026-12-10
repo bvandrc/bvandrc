@@ -188,7 +188,7 @@ export const HeadingBadge = ({
       items: [{ value: `${icon}${HEADING_GAP}${title}${HEADING_GAP}${icon}` }],
       color,
       height: HEADING_BADGE_HEIGHT,
-      weight: 'bold',
+      bold: true,
       font: 'arial',
       fontSize: HEADING_FONT_SIZE,
     })

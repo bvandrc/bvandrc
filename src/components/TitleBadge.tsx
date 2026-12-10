@@ -23,10 +23,8 @@ const TITLE_FONT = 'arial'
  * text to it would mean a larger title could only come from a larger box.
  *
  * Under the 20 a section heading uses, so the two still read as a hierarchy.
- * Just under 18 rather than 18 itself: the semibold outline reaches past the
- * glyphs, and 17.96 is the most the renderer fits in `BADGE_HEIGHT` with it.
  */
-const TITLE_FONT_SIZE = 17.9
+const TITLE_FONT_SIZE = 18
 
 /**
  * Width a title asks for on a narrow viewport, to fill exactly one line, in px.
@@ -47,9 +45,9 @@ export const TITLE_BADGE_PAD = badgePad(BADGE_HEIGHT)
 /**
  * A project's name, drawn as a badge rather than set as text.
  *
- * Semibold and underlined, so it reads as the link it is wrapped in — the
- * point of the substitution being the size, which real README text cannot
- * change. It fills `BADGE_HEIGHT` rather than padding into it, so that
+ * Bold and underlined to match what GitHub makes of a link in bold body text
+ * — the point of the substitution being the size, which real README text
+ * cannot change. It fills `BADGE_HEIGHT` rather than padding into it, so that
  * constant is the dial for how large a title reads. Carries no link of its
  * own: the title line wraps it, and takes `href` only to name it on hover.
  */
@@ -58,7 +56,7 @@ export const TitleBadge = ({ name, href }: { name: string; href: string }) => {
     badgeSrc({
       items: [{ value: name }],
       color,
-      weight: 'semibold',
+      bold: true,
       underline: true,
       font: TITLE_FONT,
       fontSize: TITLE_FONT_SIZE,
