@@ -1,4 +1,9 @@
-import { type BadgeItem, type BadgeOptions, renderBadge } from 'badgesmith'
+import {
+  type BadgeItem,
+  type BadgeOptions,
+  type BadgeStyle,
+  renderBadge,
+} from 'badgesmith'
 
 /** The deployed worker that renders every badge on a project's title line. */
 const WORKER_ORIGIN = 'https://badgesmith.bvandrc.workers.dev'
@@ -16,9 +21,9 @@ const WORKER_ORIGIN = 'https://badgesmith.bvandrc.workers.dev'
  * `contentHeight` just take more padding as it grows.
  *
  * Which leaves the largest of those needs as the whole of it: 22 is the least
- * that holds the title's 18px of Arial, and the renderer refuses anything
- * tighter rather than let the edges cut the descenders. So a larger title is
- * what this has to grow for — nothing else on the line is near it.
+ * that holds the title's 18px of semibold Arial, and the renderer refuses
+ * anything tighter rather than let the edges cut the descenders. So a larger
+ * title is what this has to grow for — nothing else on the line is near it.
  */
 export const BADGE_HEIGHT = 22
 
@@ -45,6 +50,20 @@ export const badgePad = (contentHeight: number) => (6 * contentHeight) / 14
 export const badgeGap = (count: number, pad: number) =>
   Math.max(0, Math.round((count * NBSP_WIDTH - pad) / NBSP_WIDTH))
 
+/** The weights a badge's values can be drawn in, beyond the regular one. */
+type BadgeWeight = 'bold' | 'semibold'
+
+/**
+ * The renderer's flag for each weight.
+ *
+ * It takes each as a flag of its own and refuses both at once, so one name
+ * picks the one flag rather than a caller setting two that could disagree.
+ */
+const WEIGHT_FLAGS = {
+  bold: { bold: true },
+  semibold: { semibold: true },
+} as const satisfies Record<BadgeWeight, BadgeStyle>
+
 export type BadgeParams = {
   items: BadgeItem[]
   /** icon and text fill, hex without the leading '#' */
@@ -65,7 +84,8 @@ export type BadgeParams = {
   height?: number
   /** draws the icons smaller against their values; 1 fills the height */
   iconScale?: number
-  bold?: boolean
+  /** draws the values heavier than regular; left off, they are regular */
+  weight?: BadgeWeight
   underline?: boolean
   /**
    * Face the values are drawn in.
@@ -82,6 +102,8 @@ export type BadgeParams = {
    * to how tall the badge is — and the height is what badges align by.
    */
   fontSize?: number
+  /** extra space between the letters of each value, in px */
+  letterSpacing?: number
 }
 
 /**
@@ -101,10 +123,11 @@ const badgeOptions = ({
   height = BADGE_HEIGHT,
   contentHeight = height,
   iconScale,
-  bold,
+  weight,
   underline,
   font,
   fontSize,
+  letterSpacing,
 }: BadgeParams) =>
   ({
     items,
@@ -115,15 +138,26 @@ const badgeOptions = ({
     padY: (height - contentHeight) / 2,
     iconSide: iconRight ? 'right' : undefined,
     iconScale,
-    bold,
+    // spread where `bold` always sat, so a URL's params keep their order
+    ...(weight === undefined ? {} : WEIGHT_FLAGS[weight]),
     underline,
     font,
     fontSize,
+    letterSpacing,
   }) satisfies BadgeOptions
 
-/** The URL of a badge, sized and styled like every other on the title line. */
+/**
+ * The URL of a badge, sized and styled like every other on the title line.
+ *
+ * Throws badgesmith's `InvalidBadgeError` for a badge the worker would answer
+ * with a 400, so a URL that would draw a broken image fails the build instead.
+ */
 export const badgeSrc = (params: BadgeParams) => {
-  const { items, ...style } = badgeOptions(params)
+  const options = badgeOptions(params)
+  // the package holds a badge to the worker's own limits, so drawing it here
+  // checks the URL against them; what it draws is thrown away
+  renderBadge(options)
+  const { items, ...style } = options
   // the separators are the syntax, so only the values are escaped — a project
   // name carries spaces where a count or a slug never does. An icon with no
   // value keeps its colon, which is how the worker reads that form back
