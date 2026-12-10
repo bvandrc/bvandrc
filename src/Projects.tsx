@@ -208,7 +208,9 @@ export const Projects = () => (
             {i > 0 && ' · '}
             <SectionIconLink icon={s.icon} href={href} />
             {sectionIconGap(s.icon)}
-            <a href={href}>{s.title}</a>
+            <a href={href}>
+              <strong>{s.title}</strong>
+            </a>
           </>
         )
       })}
