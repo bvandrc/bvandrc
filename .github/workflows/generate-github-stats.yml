@@ -31,7 +31,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # https://github.com/anuraghazra/github-readme-stats
       - name: Generate GitHub Overall Stats SVG
@@ -92,16 +92,10 @@ jobs:
           hide-border: true
           order-by: contributions
 
-      - name: Check for changes
-        id: git-changes
-        run: |
-          echo "changed=$(git status --porcelain | wc -l)" >> $GITHUB_OUTPUT
-
       - name: Commit Generated SVGs
-        if: steps.git-changes.outputs.changed != '0'
-        uses: actions4git/add-commit-push@v1
+        uses: stefanzweifel/git-auto-commit-action@v7
         with:
-          commit-message: 'automated: update GitHub stats SVGs'
+          commit_message: 'automated: update GitHub stats SVGs'
 
   generate-metrics:
     # this does its own commit, so it's in its own job
@@ -112,7 +106,7 @@ jobs:
       contents: write
     if: ${{ (github.event_name != 'workflow_dispatch') || (inputs.metrics == 'true') }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       # - name: Cache Metrics
       #   uses: actions/cache@v3
