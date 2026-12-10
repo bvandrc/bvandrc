@@ -3,7 +3,6 @@ import { render as renderBase } from 'preact-render-to-string/jsx'
 
 import { Lines } from './components/Lines'
 import { SectionHeader } from './components/SectionHeadings'
-import { SITE_URL } from './constants'
 import { BEYOND_CODE, INTRO_LINES } from './content/about'
 import { SECTIONS } from './content/sections'
 import { Projects } from './Projects'
@@ -27,18 +26,6 @@ ${render(
    * SDET, React developer, type-safety maximalist. 9 years writing code and tests.
    * I build React apps, Python DJ tools, and npm packages for testing and CI.
    */
-)}
-
-${render(
-  // Here rather than in INTRO_LINES, which bvandercar.dev shows too, where
-  // a link to itself would go nowhere.
-  <p>
-    🌐{' '}
-    <a href={SITE_URL} target="_blank" rel="noopener">
-      bvandercar.dev
-    </a>{' '}
-    🌐
-  </p>
 )}
 
 ${SectionHeader(SECTIONS.PROJECTS.icon, SECTIONS.PROJECTS.title)}

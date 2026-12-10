@@ -14,12 +14,6 @@
   Most of what's here started as something I needed and couldn't find.
 </p>
 
-<p>
-  🌐 
-  <a href="https://bvandercar.dev/" target="_blank" rel="noopener">bvandercar.dev</a>
-   🌐
-</p>
-
 ## 🌟&nbsp; Projects &nbsp;🌟
 
 <p>

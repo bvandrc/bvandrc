@@ -4,9 +4,6 @@ export const repoUrl = (repo: string) => `https://github.com/bvandrc/${repo}`
 /** A page saying a project's repo is private, which its links go to rather than a 404. */
 export const PRIVATE_REPO_URL = `${repoUrl('bvandrc')}/blob/main/docs/private-repo.md`
 
-/** My portfolio site, which shows this README's projects with live previews and charts. */
-export const SITE_URL = 'https://bvandercar.dev/'
-
 export const ICON_GRAY = '8B949E'
 
 /**
