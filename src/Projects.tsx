@@ -61,7 +61,7 @@ const ICON_GAP = badgeGap(TEXT_ICON_GAP, TYPE_ICON_PAD)
 const BADGE_GAP = 1
 
 /** A screenshot's width, unless its project sets `screenshotWidth`. */
-const SCREENSHOT_WIDTH = 385
+const SCREENSHOT_WIDTH = 370
 
 /** A run of `&nbsp;`; `build.ts` writes the entity back out. */
 const Gap = ({ n }: { n: number }) => <>{'\u00a0'.repeat(n)}</>

@@ -38,7 +38,7 @@
   My flagship project: after trying 30+ to-do apps, I built my own. An offline-first, cross-device-synced task manager with advanced ranking, nesting, dependencies, customization, and rules. 670+ PRs, each reviewed and refined.
   <br />
   <a href="https://taskrankr.com/guest" target="_blank" rel="noopener">
-    <img src="./project-screenshots/resized/screenshot-taskrankr.png" width="385" alt="TaskRankr — screenshot preview" />
+    <img src="./project-screenshots/resized/screenshot-taskrankr.png" width="370" alt="TaskRankr — screenshot preview" />
   </a>
 </p>
 <p>
@@ -47,7 +47,7 @@
   Interactive map of years of my GPS bike ride data.
   <br />
   <a href="https://bvandrc.github.io/bike-ride-mapper/" target="_blank" rel="noopener">
-    <img src="./project-screenshots/resized/screenshot-bike-ride-mapper.png" width="385" alt="Bike Ride Tracker — screenshot preview" />
+    <img src="./project-screenshots/resized/screenshot-bike-ride-mapper.png" width="370" alt="Bike Ride Tracker — screenshot preview" />
   </a>
 </p>
 <p>
@@ -56,7 +56,7 @@
   My portfolio: this page's projects with live previews, and charts of each one's commits, PRs, and downloads over time.
   <br />
   <a href="https://bvandercar.dev/" target="_blank" rel="noopener">
-    <img src="./project-screenshots/resized/screenshot-bvandercar-dev.png" width="385" alt="Portfolio Website — screenshot preview" />
+    <img src="./project-screenshots/resized/screenshot-bvandercar-dev.png" width="370" alt="Portfolio Website — screenshot preview" />
   </a>
 </p>
 <p>

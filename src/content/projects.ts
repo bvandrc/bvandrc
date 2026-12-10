@@ -22,7 +22,7 @@ export type Project = {
   /** screenshot path; its alt text is derived from the project name */
   screenshot?: string
   /**
-   * The README's width for the screenshot, in px. Defaults to 385.
+   * The README's width for the screenshot, in px. Defaults to 370.
    *
    * Narrower for a side project, so it stays in line with the others while
    * taking less of the page. bvandercar.dev ignores it.
