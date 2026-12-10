@@ -15,6 +15,7 @@ import type { Project } from './content/projects'
 import { fillBlurb, PROJECTS } from './content/projects'
 import { REPO_COUNTS } from './generated/repo-counts'
 import { badgeGap, NBSP_WIDTH } from './lib/badge'
+import { nbsp } from './lib/nbsp'
 
 /** `&nbsp;` after the title back when it was text. */
 const TEXT_TITLE_GAP = 4
@@ -69,8 +70,8 @@ const DEFAULT_SCREENSHOT_WIDTH = 380
  */
 const CONTENTS_GAP = 2
 
-/** A run of `&nbsp;`; `build.ts` writes the entity back out. */
-const Gap = ({ n }: { n: number }) => <>{'\u00a0'.repeat(n)}</>
+/** A run of `&nbsp;`, as JSX. */
+const Gap = ({ n }: { n: number }) => <>{nbsp(n)}</>
 
 /**
  * A blank image `width` wide, which a narrow viewport shrinks to nothing.
@@ -214,7 +215,7 @@ export const Projects = () => (
             {/* ends in a plain space, so the row can wrap between entries,
                 and any line break the printer adds collapses into it; one text
                 node with the &nbsp;s, since a lone space is dropped */}
-            {i > 0 && `${'\u00a0'.repeat(CONTENTS_GAP)} `}
+            {i > 0 && `${nbsp(CONTENTS_GAP)} `}
             <SectionIconLink icon={s.icon} href={href} />
             {sectionIconGap(s.icon)}
             <a href={href}>

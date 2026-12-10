@@ -1,5 +1,6 @@
 import type { SectionLogo } from '../content/projects'
 import { badgeGap, badgePad, badgeSrc } from '../lib/badge'
+import { nbsp } from '../lib/nbsp'
 
 /**
  * Heading fills: GitHub's own body text colour for each theme.
@@ -88,9 +89,7 @@ export const SectionIcon = ({
  * line's size already exceeds the one space there, leaving none to write.
  */
 const iconGap = (icon: string | SectionLogo, count: number, height: number) =>
-  '\u00a0'.repeat(
-    typeof icon === 'string' ? count : badgeGap(count, badgePad(height))
-  )
+  nbsp(typeof icon === 'string' ? count : badgeGap(count, badgePad(height)))
 
 /**
  * A contents-line icon, carrying a link only where it has to.
@@ -159,7 +158,7 @@ export const SectionTitle = ({
  * which the proxy serving these forbids. The renderer measures them as spaces,
  * which is what they advance as.
  */
-const HEADING_GAP = '\u00a0'.repeat(4)
+const HEADING_GAP = nbsp(4)
 
 /**
  * A section title drawn as a badge, emoji and all.
