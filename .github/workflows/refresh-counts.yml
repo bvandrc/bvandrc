@@ -49,16 +49,10 @@ jobs:
         run: pnpm build
 
       - name: Commit any change
-        run: |
-          if git diff --quiet; then
-            echo "counts unchanged"
-            exit 0
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add src/generated/repo-counts.ts README.md
-          git commit -m "chore: refresh repo counts"
-          git push
+        uses: stefanzweifel/git-auto-commit-action@v7
+        with:
+          commit_message: 'chore: refresh repo counts'
+          file_pattern: src/generated/repo-counts.ts README.md
 
       - name: Report repos that could not be read
         if: steps.fetch.outcome == 'failure'

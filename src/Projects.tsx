@@ -66,7 +66,9 @@ const DEFAULT_SCREENSHOT_WIDTH = 380
 
 /**
  * `&nbsp;` between the contents line's entries, before the plain space that
- * ends the gap. No `·` between them: each entry's icon already marks its start.
+ * ends the gap.
+ *
+ * No `·` between them: each entry's icon already marks its start.
  */
 const CONTENTS_GAP = 2
 
